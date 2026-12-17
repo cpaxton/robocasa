@@ -828,7 +828,7 @@ class Counter(ProcGenFixture):
 
             if len(valid_geoms) > 0:
                 # remove duplicates as needed
-                valid_geoms = list(set(valid_geoms))
+                valid_geoms = list(dict.fromkeys(valid_geoms))
 
             for g in valid_geoms:
                 top_pos = s2a(g.get("pos"))
